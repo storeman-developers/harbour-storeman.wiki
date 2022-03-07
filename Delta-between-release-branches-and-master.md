@@ -21,3 +21,6 @@ Note that the single commit, which makes up the difference between v0.2.10 and v
 
 Note that there is another `harbour-storeman` sub-repository at the Sailfish&nbsp;OS OBS with the suffix `*-testing`, which is fed from the `dev` branch.  This is likely compiled against the newest Sailfish&nbsp;OS release target, hence it may not run on older Sailfish&nbsp;OS releases.  Mind that the `dev` contains code aimed at Sailfish&nbsp;OS releases from 3.3.0 to 4.1.0, hence the share functionality will not work on Sailfish&nbsp;OS releases ≥ 4.2.0.
 
+The Storeman installer resides in a sibling repository: https://github.com/storeman-developers/harbour-storeman-installer<br />
+It is a "noarch" package which works on all CPU-architectures and should work on all Sailfish&nbsp;OS releases of the last couple of years.<br />
+Mind that Storeman proper is currently provided for Sailfish&nbsp;OS releases ≥ 3.1.0, only.  Although the package for Sailfish OS 3.1.0 may work on older Sailfish&nbsp;OS releases, when manually downloaded and installed (though unlikely for < 2.2.0).  As a last resort one can still download and install Storeman 0.2.8.
