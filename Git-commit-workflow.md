@@ -1,1 +1,1 @@
-See issue #12
+See [issue #163](https://github.com/storeman-developers/harbour-storeman/issues/163).
