@@ -1,4 +1,4 @@
-### Differences between the release branches and the master branch
+**Differences between the release branches and the master branch**
 * `sfos4.2` branch for SFOS ≥ 4.2.0, aiming at [the suffix-less sub-repo at OBS](https://build.sailfishos.org/project/show/home:mentaljam)
   What is in this branch, but not in master: https://github.com/storeman-developers/harbour-storeman/compare/master...sfos4.2
   On first sight this is looking fine and reasonable.
