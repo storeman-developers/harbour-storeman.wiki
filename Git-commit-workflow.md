@@ -15,7 +15,7 @@ This is the commit workflow @mentaljam designed and used for his OpenRepos clien
 
 <br />
 
-The only exception from this scheme are SailfishOS release specific commits, for which pull requests are directed at a single or multiple (but never all, logically) release branch `sfos3.2`, `sfos3.3` or `sfos4.2`.
+The only exception from this scheme are SailfishOS release specific commits, for which pull requests are directed at a single (or multiple, but never all, logically) release branch out of {`sfos3.2`,`sfos3.3`,`sfos4.2`}.
 
 <br />
 
