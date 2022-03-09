@@ -1,8 +1,8 @@
 **Git commit workflow for Storeman**
 
 This is the commit workflow @mentaljam designed and used for his OpenRepos client app `harbour-storeman`.
-<br />
 
+<br />
 &nbsp;Pull requests<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼
