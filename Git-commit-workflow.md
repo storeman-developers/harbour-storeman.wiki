@@ -34,7 +34,7 @@ All these branches are automatically build checked via continuous integration (C
 
 <br />
 
-The tiny differences compared to @mentaljam's original scheme are:
+The few differences compared to @mentaljam's original scheme are:
 
 - The `dev` branch was renamed to `devel`.
 - The `devel` (ex-`dev`) branch is auto-build at GitHub for a tighter integration and quicker feedback, because the build results are directly displayed and build-logs accessible in pull requests.
