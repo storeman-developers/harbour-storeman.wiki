@@ -15,7 +15,7 @@ This is the commit workflow @mentaljam designed and used for his OpenRepos clien
 
 <br />
 
-Mind that only the release branch specific commits, for which pull requests are directed at a single (or multiple, but never all, logically) git branch out of {`sfos3.2`,`sfos3.3`,`sfos4.2`}, may be "squash merge"-commits.  All "horizontal" commits (i.e., from `devel` to `master` and from `master` to the release branches) *must* be regular merge commits!
+Mind that only the release branch specific commits, for which pull requests are directed at a single (or multiple, but never all, logically) git branch out of {`sfos3.2`,`sfos3.3`,`sfos4.2`}, might be "squash merge"-commits (regular merge commits should only be deliberately used in select cases for these branches, and rebase commits solely when you really know what you are doing).  All "horizontal" commits (i.e., from `devel` to `master` and from `master` to the release branches) *must* be regular merge commits!
 
 Note that above diagram also tries to depict that the `sfos3.3` branch should not contain branch-specific commits (*to be checked*) compared to `master` or `devel` (i.e., these are just temporal stages), in contrast to the `sfos3.2`- and `sfos4.2`-branches, which do differ by code and configuration specifically for the SailfishOS releases they support.
 
