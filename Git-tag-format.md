@@ -26,6 +26,6 @@ Because older release tags always contained two dashes, they were discarded and 
 Once understood how it works, one can play with it: For `1.2.3+git1`, `1.2.3~git1` and `1.2.3.git1` the whole string will become part of the RPM file-name, for `1.2.3-git1`, `git1/1.2.3`  and `foo/1.2.3-bar` only the `1.2.3`.
 
 
-### Add-on: Usage of the `token` parameter
+### Usage of the `token` parameter
 
-P.S.: When the `token` parameter contains a non-empty string (not a regular expression), this is used as a sub-string a valid tag must match to, otherwise the tag is discarded.  Hence I may use `sfos` as a token.
+When the `token` parameter contains a non-empty string (not a regular expression), this is used as a sub-string a valid tag must match to, otherwise the tag is discarded.  Hence `sfos` can be used as a token.
