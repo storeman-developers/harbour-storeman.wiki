@@ -1,6 +1,6 @@
 ### Summary
 
-From 27 March 2022 on, release tags are being used which conform to `sfosX.Y[.Z]/<version>-<release>`, e.g., `sfos4.2/0.3.0-2` as a tag name, which results in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm`.
+From 27 March 2022 on, for releases git tags are being used which conform to `sfosX.Y[.Z]/<version>-<release>`, e.g., `sfos4.2/0.3.0-2` as a tag name, which results at Jolla's OBS ([build.sailfishos.org](https://build.sailfishos.org/)) in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm`.
 
 ### Requirements
 
@@ -10,7 +10,7 @@ From 27 March 2022 on, release tags are being used which conform to `sfosX.Y[.Z]
 
 ### Analysis of `tar_git`
 
-Note that ŞUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at build.sailfishos.org.
+Note that ŞUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/).
 
 Jolla's `tar_git`'s source code repository: https://github.com/MeeGoIntegration/obs-service-tar-git
 The shell script, which does the job: https://github.com/MeeGoIntegration/obs-service-tar-git/blob/master/tar_git
