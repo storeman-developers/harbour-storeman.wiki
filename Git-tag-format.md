@@ -12,7 +12,7 @@ From 27 March 2022 on, for releases git tags are being used which conform to `sf
 
 Note that ŞUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/).
 
-Jolla's `tar_git`'s source code repository: https://github.com/MeeGoIntegration/obs-service-tar-git
+Jolla's `tar_git`'s source code repository: https://github.com/MeeGoIntegration/obs-service-tar-git<br />
 The shell script, which does the job: https://github.com/MeeGoIntegration/obs-service-tar-git/blob/master/tar_git
 
 I went through it until I fully understood the parsing of tags:
