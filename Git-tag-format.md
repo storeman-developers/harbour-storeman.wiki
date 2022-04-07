@@ -29,7 +29,7 @@ I went through it until I fully understood the parsing of tags:
 
 Because older release tags always contained two dashes, they were discarded and the alternate code path found `v0.2.12-master` as then newest "valid" tag (although referring to the master branch instead one of the release branches) and used it.
 
-Once understood how it works, one can play with it: For `1.2.3+git1`, `1.2.3~git1` and `1.2.3.git1` the whole string will become part of the RPM file-name, for `1.2.3-git1`, `git1/1.2.3`  and `foo/1.2.3-bar` only the `1.2.3`.  In the spec file utilised for building, the version field will be set to `1.2.3` for all examples and the release field to `foobar` for the last example.
+Once understood how it works, one can play with it: For `1.2.3+git1`, `1.2.3~git1` and `1.2.3.git1` the whole string will become part of the RPM file-name, for `1.2.3-git1`, `git1/1.2.3`  and `foo/1.2.3-bar` only the `1.2.3`.  In the spec file utilised for building, the version field will be set to `1.2.3` for all examples and the release field to `foobar` for the last example (which is later substituted by 1.I.1).
 
 
 ### Usage of the `token` parameter
