@@ -1,6 +1,6 @@
 ### Summary
 
-From 29 March 2022 on, for releases git tags are used which conform to `sfosX.Y[.Z]_release/<version>-<release>` with `<version>` being a semantic version and `<release>` being a natural number, e.g., `sfos4.2_release/0.3.0-5` as a tag name, which results at Jolla's OBS ([build.sailfishos.org](https://build.sailfishos.org/)) in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm` as the resulting RPM file name, with its spec file initially containing `Version: 0.3.0` and `Release: sfos4.2_release5`, but the release is overwritten later in the build process.
+From 29 March 2022 on, for releases git tags are used which conform to `sfosX.Y[.Z]_release/<version>-<release>` with `<version>` being a semantic version and `<release>` being a natural number ≥ 1, e.g., `sfos4.2_release/0.3.0-5` as a tag name, which results at Jolla's OBS ([build.sailfishos.org](https://build.sailfishos.org/)) in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm` as the resulting RPM file name, with its spec file initially containing `Version: 0.3.0` and `Release: sfos4.2_release5`, but the release is overwritten later in the build process.
 
 Similarly alpha / beta versions or release candidates are tagged as `sfosX.Y[.Z]_{alpha|beta|rc}/<version>-<release>` (e.g., `sfos4.2_beta/0.3.0-5`), which results at Jolla's OBS in, e.g., `harbour-storeman-0.3.0-1.7.1.jolla.armv7hl.rpm`.
 
