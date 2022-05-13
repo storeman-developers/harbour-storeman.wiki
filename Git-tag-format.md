@@ -37,7 +37,7 @@ Once understood how it works, one can play with it: For `1.2.3+git1`, `1.2.3~git
 #### Source archive name
 `tar_git` always renames the source archive to `<name>-<version>.<extension>`, while retaining the name and the extension, there seems to be no way to achieve `<name>-<version>-<release>.<extension>` as its source archive.  If no valid {https|http|ftp} path to a source archive is provided, it performs a git check out using the tag determined as described above.
 
-Hence the `%prep` section of a spec file **must** contain `%setup [-q] [-n %{name}-%{version}]`, but no other `-n` parameter can be used (which might as well be omitted)!
+Hence the `%prep` section of a spec file **must** contain [`%autosetup`](https://rpm-software-management.github.io/rpm/manual/autosetup.html) or `%setup [-q] [-n %{name}-%{version}]`, but no other `-n` parameter can be used (which might as well be omitted)!
 
 
 ### Usage of the `token` parameter
