@@ -1,18 +1,19 @@
 ### Summary
 
-From 29 March 2022 on, for releases git tags are used which conform to `sfosX.Y[.Z]_release/<version>-<release>` with `<version>` being a semantic version and `<release>` being a natural number ≥ 1, e.g., `sfos4.2_release/0.3.0-5` as a tag name, which results at Jolla's OBS ([build.sailfishos.org](https://build.sailfishos.org/)) in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm` as the resulting RPM file name, with its spec file initially containing `Version: 0.3.0` and `Release: sfos4.2_release5`, but the release is overwritten later in the build process.
+From 11 March 2023 on, for releases git tags are used which conform to `sfosX.Y[.Z]_releaseN/<version>` with `<version>` being a semantic version and `N` being a natural number ≥ 1 and `releaseN` also the set RPM `Release:` tag (i.e., content of `%{release}`), e.g., `sfos4.2_release5/0.3.0` as a tag name, which results at Jolla's OBS ([build.sailfishos.org](https://build.sailfishos.org/)) in, e.g., `harbour-storeman-0.3.0-1.13.1.jolla.armv7hl.rpm` as the resulting RPM file name, with its spec file initially containing `Version: 0.3.0` and `Release: sfos4.2_release5`, but the release is overwritten later in the build process.
 
-Similarly alpha / beta versions or release candidates are tagged as `sfosX.Y[.Z]_{alpha|beta|rc}/<version>-<release>` (e.g., `sfos4.2_beta/0.3.0-5`), which results at Jolla's OBS in, e.g., `harbour-storeman-0.3.0-1.7.1.jolla.armv7hl.rpm`.
+Similarly alpha, beta or release candidate (rc) versions are tagged as `sfosX.Y[.Z]_{alpha|beta|rc}N/<version>` (e.g., `sfos4.2_beta5/0.3.0`) and `Release:` set to `{alpha|beta|rc}N`, which results at Jolla's SailfishOS-OBS in, e.g., `harbour-storeman-0.3.0-1.7.1.jolla.armv7hl.rpm`.
 
-Note that the release number must by stubbornly increased for GitHub across all {alpha|beta|rc|release} versions to achieve the correct order of releases, while the SailfishOS-OBS will do that automatically, but separately for each OBS repository!
+Note that the `Release:` field must always be altered for GitHub (i.e., no two `{alpha|beta|rc|release}N` releases are allowed to exist for the same `Version:`) to achieve the correct order of releases, while the SailfishOS-OBS will do that automatically, but separately for each OBS repository!
 
-The `sfosX.Y[.Z]` denotes the branch in which the tag is set and the `{alpha|beta|rc|release}` the status of the software.  Hence other identifiers such as `adud` may be used to *not* trigger a build at GitHub and specific SailfishOS-OBS repositories.
+The `sfosX.Y[.Z]` denotes the branch in which the tag is set and the `{alpha|beta|rc|release}` the status of the software.  Hence other identifiers such as `adud` may be used to *not* trigger a build at GitHub and specific SailfishOS-OBS repositories, if the corresponding CI workflows are configured correspondingly (as they should).
 
 
 ### Requirements
 
 * There must be an identifier in the tag names for releases which differentiates between the release branches, because git-tags are global for a repository, i.e., one cannot use the same tag name multiple times in different branches.  Hence simply use the release branch name for that.
-* Have the regular `%version-%release` from the spec file in the tag names, because that is how the RPMs built at GitHub are named.
+* Have the regular `%version` from the spec file in the tag names, because that is how the RPMs built at GitHub are named.
+* [Non-requirement] It is very useful to also use `%release` in the git tag names, but the classical use in the form of `%version-%release` does not work if both, SailfishOS-OBS and compiling using the unaltered spec file shall be supported.  Hence the `%release` string is used in the tag prefix as denoted above.
 
 
 ### Analysis of `tar_git`
