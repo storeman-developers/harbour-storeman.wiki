@@ -2,7 +2,7 @@
 - Jolla's `tar_git`'s source code repository: https://github.com/MeeGoIntegration/obs-service-tar-git<br />
 - The shell script, which does the job: https://github.com/MeeGoIntegration/obs-service-tar-git/blob/master/tar_git
 
-Note that SUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/) (= [build.merproject.org](https://build.merproject.org/)).
+Note that SUSE's `tar_scm` is something different (though it also supports Git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/) (= [build.merproject.org](https://build.merproject.org/)).
 
 ## Tag parsing
 I went through its state as of 2020-12-14 to (at least) 2023-03-15 until I fully understood the parsing of tags:
@@ -24,10 +24,10 @@ As an "real life" example, when using `sfos4.2/0.3.0-5` as a tag name for the `h
 Because older release tags for `harbour-storeman` always contained two dashes, they were discarded and the alternate code path found `v0.2.12-master` as the newest "valid" tag (although referring to the master branch instead one of the release branches the `branch` parameter was set to) and used by `tar_git`.
 
 ## The `token` parameter
-When the `token` parameter contains a non-empty string (not a regular expression), this string is used as a sub-string an original (i.e., unprocessed) git tag must match to, otherwise the tag is discarded.  Note that such a git tag is then subjected to the processing described in steps 1 to 4, above.  Hence for the aforementioned example using the `harbour-storeman` app, `sfos` would be a suitable `token`.  Or when marking release versions with the string `release` in Git tags (e.g., `1.2.3-release2`), the string `release` is a suitable `token` to filter for.
+When the `token` parameter contains a non-empty string (not a regular expression), this string is used as a sub-string an original (i.e., unprocessed) Git tag must match to, otherwise the tag is discarded.  Note that such a Git tag is then subjected to the processing described in steps 1 to 4, above.  Hence for the aforementioned example using the `harbour-storeman` app, `sfos` would be a suitable `token`.  Or when marking release versions with the string `release` in Git tags (e.g., `1.2.3-release2`), the string `release` is a suitable `token` to filter for.
 
 ## Source archive name
-`tar_git` always renames the source archive to `<name>-<version>.<extension>`, using the processed Git tag as `<version>`.  While retaining the name and the extension, there is no way to achieve `<name>-<version>-<release>.<extension>` as its source archive, because the processing prevents any hyphens ("dashes": "-") to be retained in the processed `<version>` string.  If no valid {https|http|ftp} path to a source archive is provided, it performs a git check-out using the tag determined as described above.
+`tar_git` always renames the source archive to `<name>-<version>.<extension>`, using the processed Git tag as `<version>`.  While retaining the name and the extension, there is no way to achieve `<name>-<version>-<release>.<extension>` as its source archive, because the processing prevents any hyphens ("dashes": "-") to be retained in the processed `<version>` string.  If no valid {https|http|ftp} path to a source archive is provided, it performs a Git check-out using the tag determined as described above.
 
 Hence the `%prep` section of a spec file **must** contain [`%autosetup`](https://rpm-software-management.github.io/rpm/manual/autosetup.html) or `%setup [-q] [-n %{name}-%{version}]`, but no other `-n` parameter can be used (which might as well be omitted)!
 
