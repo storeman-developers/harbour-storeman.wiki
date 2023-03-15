@@ -1,7 +1,8 @@
-Note that SUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/).
-
+## Introduction
 - Jolla's `tar_git`'s source code repository: https://github.com/MeeGoIntegration/obs-service-tar-git<br />
 - The shell script, which does the job: https://github.com/MeeGoIntegration/obs-service-tar-git/blob/master/tar_git
+
+Note that SUSE's `tar_scm` is something different (though it also supports git / GitHub) and not installed at [build.sailfishos.org](https://build.sailfishos.org/) (= [build.merproject.org](https://build.merproject.org/)).
 
 ## Tag parsing
 I went through its state as of 2020-12-14 to (at least) 2023-03-15 until I fully understood the parsing of tags:
