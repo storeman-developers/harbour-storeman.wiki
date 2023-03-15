@@ -1,6 +1,6 @@
 **Differences between the release branches and the master branch**
 
-The prefix indicated by "\*" for all mentioned suffixes below is `harbour-storeman`.
+The prefix indicated by "**\***" for all mentioned suffixes below is `harbour-storeman`.
 
 * `sfos4.2` branch for Sailfish&nbsp;OS releases ≥ 4.2.0, which is consumed at the Sailfish-OBS by the **suffix-less** package at [home:mentaljam](https://build.sailfishos.org/project/show/home:mentaljam), the "**\*-sfos4.2**" package at [home:olf's sub-project `harbour-storeman`](https://build.sailfishos.org/project/show/home:olf:harbour-storeman) and [SailfishOS:Chum](https://build.sailfishos.org/package/show/sailfishos:chum/harbour-storeman-sfos4.2) / [SailfishOS:Chum testing](https://build.sailfishos.org/package/show/sailfishos:chum:testing/harbour-storeman-sfos4.2).
   
