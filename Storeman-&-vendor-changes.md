@@ -17,4 +17,4 @@ Storeman must obey "[vendor stickiness](https://en.opensuse.org/SDB:Vendor_chang
 
 ##### Vendor changes of packages managed by the SailfishOS:Chum GUI app
 
-<sup>Note that the SailfishOS:Chum repository differs in this regard, because ["system package"-superseding packages are not allowed](https://github.com/sailfishos-chum/main#developers-guide) there, plus package submissions are manually scrutinised.  Hence the [SailfishOS:Chum GUI app might ignore vendor changes when updating packages](https://github.com/sailfishos-chum/sailfishos-chum-gui/issues/198).</sup> 
+<sup>Note that the SailfishOS:Chum repository differs in this regard, because ["system package"-superseding packages are not allowed](https://github.com/sailfishos-chum/main#developers-guide) there, plus package submissions are manually scrutinised.  But due to an old, lasting bug in `packagekitd` it is not feasible to [optionally allow SailfishOS:Chum GUI app to ignore vendor changes when updating packages](https://github.com/sailfishos-chum/sailfishos-chum-gui/issues/198).</sup> 
