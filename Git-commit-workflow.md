@@ -31,7 +31,7 @@ The few differences compared to @mentaljam's original scheme are:
 - The `dev` branch was renamed to `devel`.
 - The `devel` (ex-`dev`) branch is auto-build at GitHub for a tighter integration and quicker feedback, because the build results are directly displayed and build-logs accessible in pull requests.
 - The `master` branch instead of the `devel` (ex-`dev`) branch is build-checked as `harbour-storeman-testing` at the SailfishOS-OBS.
-- [September 2023] Rename branch `sfos3.2` to `sfos3.1` in order to reflect reality and avoid confusion (PR #454).
+- [September 2023] Rename branch `sfos3.2` to `sfos3.1` in order to reflect reality and avoid confusion ([PR #454](https://github.com/storeman-developers/harbour-storeman/pull/454)).
 
 <br />
 
