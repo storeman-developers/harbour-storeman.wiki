@@ -37,7 +37,9 @@ When the `token` parameter contains a non-empty string (not a regular expression
 Hence the `%prep` section of a spec file **must** contain [`%autosetup`](https://rpm-software-management.github.io/rpm/manual/autosetup.html) or `%setup [-q] [-n %{name}-%{version}]`, but no other `-n` parameter can be used (which might as well be omitted)!
 
 ## Changelog extraction / processing
-\<ToDo\>
+\<ToDo\><br />
+<sub>This open \<ToDo\> WRT changelog extraction / processing is briefly, but not at all conclusively addressed in [sailfishos-patches/patchmanager#327](https://github.com/sailfishos-patches/patchmanager/issues/327).</sub>
 
 ## Notes
 - A slightly shortened version of this document was [submitted as `tar_git`'s README.md](https://github.com/MeeGoIntegration/obs-service-tar-git/pull/4).
+- Both are based on the experiences documented in [sailfishos-chum/main#77 (comment)](https://github.com/sailfishos-chum/main/issues/77#issuecomment-1079780452) ff.
